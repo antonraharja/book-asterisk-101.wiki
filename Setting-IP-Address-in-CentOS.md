@@ -17,7 +17,7 @@ Edit /etc/sysconfig/network-scripts/ifcfg-eth0
 
 Change ```BOOTPROTO=dhcp``` to ```BOOTPROTO=static```
 
-Change to 2 new lines:
+Add 2 new lines:
 
 ```
 IPPADDR=192.168.1.12
@@ -77,7 +77,7 @@ Check network route:
 # route -n
 ```
 
-Ping:
+Ping the gateway and ping Internet:
 
 ```
 # ping 192.168.1.1
