@@ -4,7 +4,7 @@ Setting IP Address in CentOS
 Edit /etc/sysconfig/network
 ---------------------------
 
-Below is an example of ```/etc/sysconfig/network```.
+Below is an example of ```/etc/sysconfig/network```:
 
 ```
 NETWORKING=yes
