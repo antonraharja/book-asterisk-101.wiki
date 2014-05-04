@@ -102,6 +102,10 @@ Look for option ```live_dangerously```, the default value on Asterisk 11 is ```n
 
 Change ```;live_dangerously = no``` to ```live_dangerously = no``` (notice that semi-colon character or the comment mark is removed).
 
+More about **live_dangerously**:
+
+* https://wiki.asterisk.org/wiki/display/AST/Privilege+Escalations+with+Dialplan+Functions
+
 Last, setup init script so that asterisk will run on every reboot:
 
 ```
