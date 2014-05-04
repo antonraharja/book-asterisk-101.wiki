@@ -15,6 +15,8 @@ defaultuser=101
 secret=112233
 host=dynamic
 qualify=yes
+disallow=all
+allow=ulaw
 ```
 
 Reload SIP configuration
