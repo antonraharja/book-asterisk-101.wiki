@@ -30,8 +30,9 @@ Install development packages
 Please make sure that you have installed these packages correctly
 
 ```
-root@ippbx01~# apt-get install build-essential zlib1g-dev libxml2-dev libncurses-dev libnewt-dev
-root@ippbx01~# linux-headers-$(uname -r) libmysqlclient-dev  libssl-dev subversion wget
+root@ippbx01~# apt-get install build-essential zlib1g-dev libxml2-dev libncurses-dev
+root@ippbx01~# apt-get install libnewt-dev linux-headers-$(uname -r) libmysqlclient-dev
+root@ippbx01~# apt-get install libssl-dev subversion wget
 ```
 
 Make sure all the packages are in this directory (```/home/anton```).
@@ -98,27 +99,32 @@ root@ippbx01:~/asterisk-11.9.0# make samples
 Setup init script so that asterisk will run on every reboot:
 
 ```
-root@ippbx01:~/asterisk-1.8.15.1# cp contrib/init.d/rc.redhat.asterisk  /etc/init.d/  
-root@ippbx01:~/asterisk-1.8.15.1# chkconfig --add rc.redhat.asterisk
-root@ippbx01:~/asterisk-1.8.15.1# chkconfig rc.redhat.asterisk on
-root@ippbx01:~/asterisk-1.8.15.1# vi /etc/init.d/rc.redhat.asterisk
+root@ippbx01:~/asterisk-11.9.0# cp contrib/init.d/rc.debian.asterisk /etc/init.d/  
+root@ippbx01:~/asterisk-11.9.0# update-rc.d rc.debian.asterisk defaults
 ```
 
-Edit ```AST_SBIN``` in ```/etc/init.d/rc.redhat.asterisk``` to ```AST_SBIN=/usr/sbin```.
-
-Disable selinux
----------------
-
-Edit ```/etc/sysconfig/selinux``` and change ```SELINUX=enforcing``` to ```SELINUX=disabled```.
-
-Disable iptables (for now)
---------------------------
+Edit /etc/init.d/rc.debian.asterisk
+-----------------------------------
 
 ```
-root@ippbx01:~# chkconfig iptables off
+root@ippbx01:~/asterisk-11.9.0# vi /etc/init.d/rc.debian.asterisk
 ```
 
-Next time, you can enable it with options to unblock required ports only and block the rest.
+Locate these configuration and change them:
+
+```
+DAEMON=__ASTERISK_SBIN_DIR__/asterisk
+ASTVARRUNDIR=__ASTERISK_VARRUN_DIR__
+ASTETCDIR=__ASTERISK_ETC_DIR__
+```
+
+Change into:
+
+```
+DAEMON=/usr/sbin/asterisk
+ASTVARRUNDIR=/var/run/asterisk
+ASTETCDIR=/etc/asterisk
+```
 
 Reboot and check if asterisk is running
 ---------------------------------------
@@ -133,4 +139,10 @@ Check if asterisk allocates network ports:
 
 ```
 root@ippbx01:~# netstat -lnptu | grep asterisk
+```
+
+Enter Asterisk console:
+
+```
+root@ippbx01:~# asterisk -rvvv
 ```
