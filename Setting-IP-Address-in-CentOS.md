@@ -1,6 +1,3 @@
-Setting IP Address in CentOS
-============================
-
 Edit /etc/sysconfig/network
 ---------------------------
 
