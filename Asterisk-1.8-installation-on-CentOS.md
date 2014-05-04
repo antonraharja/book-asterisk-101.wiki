@@ -6,12 +6,12 @@ Description
 
 My machine name is ```ippbx01```, my normal user's username is ```anton```.  
 My Linux distro is ```CentOS 6.3 minimal```.  
+
 I use user ```root``` the whole time.
 
 Please make sure that your CentOS is reachable from other workstations, and connected properly to the internet.
 
 I put all source codes (*.gz files) in ```/root```, this is done by doing scp to the server using command scp, nautilus or winscp, or other methods. The point is to get the source packages uploaded to CentOS.
-
 
 Update CentOS packages
 ----------------------
@@ -44,7 +44,7 @@ Install libpri first
 --------------------
 
 ```
-root@ippbx01:~# tar  -zxvf  libpri-1.4.12.tar.gz           
+root@ippbx01:~# tar -zxvf  libpri-1.4.12.tar.gz           
 root@ippbx01:~# cd libpri-1.4.12
 root@ippbx01:~/libpri-1.4.12# make                         
 root@ippbx01:~/libpri-1.4.12# make install                 
@@ -70,7 +70,7 @@ Continue to install DAHDI
 -------------------------
 
 ```
-root@ippbx01:~# tar  -zxf  dahdi-linux-complete-2.6.1+2.6.1.tar.gz   
+root@ippbx01:~# tar -zxf  dahdi-linux-complete-2.6.1+2.6.1.tar.gz   
 root@ippbx01:~# cd dahdi-linux-complete-2.6.1+2.6.1
 root@ippbx01:~/dahdi-linux-complete-2.6.1+2.6.1# make                
 root@ippbx01:~/dahdi-linux-complete-2.6.1+2.6.1# make install        
