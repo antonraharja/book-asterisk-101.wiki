@@ -55,11 +55,13 @@ Restart network
 ---------------
 
 ```
-# /etc/init.d/network restart
+/etc/init.d/network restart
+```
 
 or
 
-# service network restart
+```
+service network restart
 ```
 
 Do some checking
@@ -68,20 +70,20 @@ Do some checking
 Check IP address:
 
 ```
-# ifconfig
+ifconfig
 ```
 
 Check network route:
 
 ```
-# route -n
+route -n
 ```
 
 Ping the gateway and ping Internet:
 
 ```
-# ping 192.168.1.1
-# ping yahoo.com
+ping 192.168.1.1
+ping yahoo.com
 ```
 
 References
