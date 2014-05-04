@@ -31,7 +31,7 @@ Please make sure that you have installed these packages correctly
 
 ```
 root@ippbx01~# apt-get install build-essential zlib1g-dev libxml2-dev libncurses-dev libnewt-dev
-root@ippbx01~# linux-headers-$(uname -r) libmysqlclient-dev  libssl-dev wget
+root@ippbx01~# linux-headers-$(uname -r) libmysqlclient-dev  libssl-dev subversion wget
 ```
 
 Make sure all the packages are in this directory (```/home/anton```).
@@ -70,23 +70,29 @@ Finally install Asterisk
 ------------------------
 
 ```
-root@ippbx01:~# tar -zxf  asterisk-1.8.15.1.tar.gz          
-root@ippbx01:~# cd asterisk-1.8.15.1
+root@ippbx01:~# tar -zxf asterisk-11-current.tar.gz
+root@ippbx01:~# cd asterisk-11.9.0/
 ```
 
-Please note that if you upgrade or re-compile, do these 4 steps on every upgrade:
+Get the source of MP3. Of course if you don't plan to use MP3 files then you don't need to get it.
 
 ```
-root@ippbx01:~/asterisk-1.8.15.1# ./configure                
-root@ippbx01:~/asterisk-1.8.15.1# make menuconfig            
-root@ippbx01:~/asterisk-1.8.15.1# make                       
-root@ippbx01:~/asterisk-1.8.15.1# make install    
+root@ippbx01:~/asterisk-11.9.0# ./contrib/scripts/get_mp3_source.sh
 ```
 
-Do this once, if you upgrade or re-compile, do not repeat this step:
+Please note that if you upgrade or re-compile always do these 4 steps on every upgrade:
 
 ```
-root@ippbx01:~/asterisk-1.8.15.1# make samples  
+root@ippbx01:~/asterisk-11.9.0# ./configure
+root@ippbx01:~/asterisk-11.9.0# make menuconfig
+root@ippbx01:~/asterisk-11.9.0# make
+root@ippbx01:~/asterisk-11.9.0# make install
+```
+
+Do below command once only on first installation. If you upgrade or re-compile then do not repeat this step:
+
+```
+root@ippbx01:~/asterisk-11.9.0# make samples  
 ```
 
 Setup init script so that asterisk will run on every reboot:
