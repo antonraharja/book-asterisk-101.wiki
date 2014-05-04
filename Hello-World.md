@@ -21,7 +21,7 @@ Reload SIP configuration
 ------------------------
 
 ```
-# asterisk -rx "sip reload"
+asterisk -rx "sip reload"
 ```
 
 Configure user agent
@@ -35,14 +35,19 @@ Check registration status in server
 -----------------------------------
 
 ```
-# asterisk -r
-> sip show peers
+asterisk -r
 ```
 
-or use a single line of command from Linux console:
+Above command will make you enter Asterisk console. Run this command inside Asterisk console.
 
 ```
-# asterisk -rx "sip show peers"
+sip show peers
+```
+
+Other way to do it is by running it using a single line of command from Linux console:
+
+```
+asterisk -rx "sip show peers"
 ```
 
 Dial
