@@ -70,7 +70,7 @@ Continue to install DAHDI
 -------------------------
 
 ```
-root@ippbx01:~# tar -zxf  dahdi-linux-complete-2.6.1+2.6.1.tar.gz   
+root@ippbx01:~# tar -zxf dahdi-linux-complete-2.6.1+2.6.1.tar.gz   
 root@ippbx01:~# cd dahdi-linux-complete-2.6.1+2.6.1
 root@ippbx01:~/dahdi-linux-complete-2.6.1+2.6.1# make                
 root@ippbx01:~/dahdi-linux-complete-2.6.1+2.6.1# make install        
@@ -82,7 +82,7 @@ Finally install Asterisk
 ------------------------
 
 ```
-root@ippbx01:~# tar -zxf  asterisk-1.8.15.1.tar.gz          
+root@ippbx01:~# tar -zxf asterisk-1.8.15.1.tar.gz          
 root@ippbx01:~# cd asterisk-1.8.15.1
 ```
 
