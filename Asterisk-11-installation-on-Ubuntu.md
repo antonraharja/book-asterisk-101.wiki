@@ -96,7 +96,13 @@ Do below command once only on first installation. If you upgrade or re-compile t
 root@ippbx01:~/asterisk-11.9.0# make samples  
 ```
 
-Setup init script so that asterisk will run on every reboot:
+Continue installation, next to edit ```/etc/asterisk/asterisk.conf```.
+
+Look for option ```live_dangerously```, the default value on Asterisk 11 is ```no``` but commented so its a ```yes``` actually. On Asterisk 12 this option will be defaulted to ```no``` therefore I suggest to follow that.
+
+Change ```;live_dangerously = no``` to ```live_dangerously = no``` (notice that semi-colon character or the comment mark is removed).
+
+Last, setup init script so that asterisk will run on every reboot:
 
 ```
 root@ippbx01:~/asterisk-11.9.0# cp contrib/init.d/rc.debian.asterisk /etc/init.d/  
