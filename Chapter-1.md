@@ -1,5 +1,8 @@
-* [[Setting IP address in CentOS|setting-ip-address-in-centos]]
-* [[Setting IP address in Ubuntu|setting-ip-address-in-ubuntu]]
-* [[Asterisk 1.8 installation on CentOS 6.3|asterisk-1-8-installation-on-centos-6-3]]
-* [[Asterisk 11 installation on Ubuntu 14.04|asterisk-11-installation-on-ubuntu-14-04]]
-* [[Setting and testing first SIP extension|setting-and-testing-first-sip-extension]]
+Chapter 1
+=========
+
+* [[Setting IP address in CentOS]]
+* [[Setting IP address in Ubuntu]]
+* [[Asterisk 1.8 installation on CentOS 6.3]]
+* [[Asterisk 11 installation on Ubuntu 14.04]]
+* [[Setting and testing first SIP extension]]
