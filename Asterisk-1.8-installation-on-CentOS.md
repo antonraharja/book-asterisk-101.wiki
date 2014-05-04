@@ -4,8 +4,9 @@ Asterisk 1.8 Installation in CentOS
 Description
 -----------
 
-My machine name is ```ippbx01```, my normal user's username is ```anton```.  
-My Linux distro is ```CentOS 6.3 minimal```.  
+My machine name is ```ippbx01```, my normal user's username is ```anton```.
+
+My Linux distro is ```CentOS 6.3 minimal```.
 
 I use user ```root``` the whole time.
 
@@ -17,7 +18,7 @@ Update CentOS packages
 ----------------------
 
 ```
-root@ippbx01~# yum update
+yum update
 ```
 
 Reboot your CentOS after yum finish updating.
@@ -28,27 +29,27 @@ Install development packages
 Please make sure that you have installed these packages correctly
 
 ```
-root@ippbx01~# yum install gcc gcc-c++ make kernel-devel ncurses-devel 
-root@ippbx01~# yum install newt-devel mysql-devel openssl-devel libxml2-devel
-root@ippbx01~# yum install zlib-devel wget perl
+yum install gcc gcc-c++ make kernel-devel ncurses-devel 
+yum install newt-devel mysql-devel openssl-devel libxml2-devel
+yum install zlib-devel wget perl
 ```
 
 Make sure all the packages are in this directory (```/root```).
 
 ```
-root@ippbx01~# cd /root                                        
-root@ippbx01~# ls                                         
+cd /root                                        
+ls                                         
 ```
 
 Install libpri first
 --------------------
 
 ```
-root@ippbx01:~# tar -zxvf  libpri-1.4.12.tar.gz           
-root@ippbx01:~# cd libpri-1.4.12
-root@ippbx01:~/libpri-1.4.12# make                         
-root@ippbx01:~/libpri-1.4.12# make install                 
-root@ippbx01:~/libpri-1.4.12# cd ../
+tar -zxvf  libpri-1.4.12.tar.gz           
+cd libpri-1.4.12
+make                         
+make install                 
+cd ../
 ```
 
 A slight detour
@@ -60,54 +61,53 @@ Please make sure that the result of ```uname -r``` reflected the updated kernel 
 This process is important to get ```DAHDI``` working properly.
 
 ```
-root@ippbx01:~# uname -r
-root@ippbx01:~# cd /usr/src/kernels
-root@ippbx01:~# ln -s `uname -r` 2.6.32-279.el6.i686
-root@ippbx01:~# cd
+uname -r
+/usr/src/kernels
+ln -s $(uname -r) 2.6.32-279.el6.i686
 ```
 
 Continue to install DAHDI
 -------------------------
 
 ```
-root@ippbx01:~# tar -zxf dahdi-linux-complete-2.6.1+2.6.1.tar.gz   
-root@ippbx01:~# cd dahdi-linux-complete-2.6.1+2.6.1
-root@ippbx01:~/dahdi-linux-complete-2.6.1+2.6.1# make                
-root@ippbx01:~/dahdi-linux-complete-2.6.1+2.6.1# make install        
-root@ippbx01:~/dahdi-linux-complete-2.6.1+2.6.1# make config         
-root@ippbx01:~/dahdi-linux-complete-2.6.1+2.6.1# cd ../
+tar -zxf dahdi-linux-complete-2.6.1+2.6.1.tar.gz   
+cd dahdi-linux-complete-2.6.1+2.6.1
+make                
+make install        
+make config         
+cd ../
 ```
 
 Finally install Asterisk
 ------------------------
 
 ```
-root@ippbx01:~# tar -zxf asterisk-1.8.15.1.tar.gz          
-root@ippbx01:~# cd asterisk-1.8.15.1
+tar -zxf asterisk-1.8.15.1.tar.gz          
+cd asterisk-1.8.15.1
 ```
 
 Please note that if you upgrade or re-compile, do these 4 steps on every upgrade:
 
 ```
-root@ippbx01:~/asterisk-1.8.15.1# ./configure                
-root@ippbx01:~/asterisk-1.8.15.1# make menuconfig            
-root@ippbx01:~/asterisk-1.8.15.1# make                       
-root@ippbx01:~/asterisk-1.8.15.1# make install    
+./configure                
+make menuconfig            
+make                       
+make install    
 ```
 
 Do this once, if you upgrade or re-compile, do not repeat this step:
 
 ```
-root@ippbx01:~/asterisk-1.8.15.1# make samples  
+make samples  
 ```
 
 Setup init script so that asterisk will run on every reboot:
 
 ```
-root@ippbx01:~/asterisk-1.8.15.1# cp contrib/init.d/rc.redhat.asterisk /etc/init.d/  
-root@ippbx01:~/asterisk-1.8.15.1# chkconfig --add rc.redhat.asterisk
-root@ippbx01:~/asterisk-1.8.15.1# chkconfig rc.redhat.asterisk on
-root@ippbx01:~/asterisk-1.8.15.1# vi /etc/init.d/rc.redhat.asterisk
+cp contrib/init.d/rc.redhat.asterisk /etc/init.d/  
+chkconfig --add rc.redhat.asterisk
+chkconfig rc.redhat.asterisk on
+vi /etc/init.d/rc.redhat.asterisk
 ```
 
 Edit ```AST_SBIN``` in ```/etc/init.d/rc.redhat.asterisk``` to ```AST_SBIN=/usr/sbin```.
@@ -121,7 +121,7 @@ Disable iptables (for now)
 --------------------------
 
 ```
-root@ippbx01:~# chkconfig iptables off
+chkconfig iptables off
 ```
 
 Next time, you can enable it with options to unblock required ports only and block the rest.
@@ -132,17 +132,17 @@ Reboot and check if asterisk is running
 Check if the process is exists:
 
 ```
-root@ippbx01:~# ps ax | grep asterisk
+ps ax | grep asterisk
 ```
 
 Check if asterisk allocates network ports:
 
 ```
-root@ippbx01:~# netstat -lnptu | grep asterisk
+netstat -lnptu | grep asterisk
 ```
 
 Enter Asterisk console:
 
 ```
-root@ippbx01:~# asterisk -rvvv
+asterisk -rvvv
 ```
