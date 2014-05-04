@@ -104,7 +104,7 @@ root@ippbx01:~/asterisk-1.8.15.1# make samples
 Setup init script so that asterisk will run on every reboot:
 
 ```
-root@ippbx01:~/asterisk-1.8.15.1# cp contrib/init.d/rc.redhat.asterisk  /etc/init.d/  
+root@ippbx01:~/asterisk-1.8.15.1# cp contrib/init.d/rc.redhat.asterisk /etc/init.d/  
 root@ippbx01:~/asterisk-1.8.15.1# chkconfig --add rc.redhat.asterisk
 root@ippbx01:~/asterisk-1.8.15.1# chkconfig rc.redhat.asterisk on
 root@ippbx01:~/asterisk-1.8.15.1# vi /etc/init.d/rc.redhat.asterisk
