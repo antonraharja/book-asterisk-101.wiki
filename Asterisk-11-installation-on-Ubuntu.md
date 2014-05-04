@@ -47,23 +47,23 @@ Install DAHDI first
 Before installing DAHDI please make sure that the result of ```uname -r``` reflected the updated kernel version and installed linux headers.
 
 ```
-root@ippbx01:~# tar  -zxf  dahdi-linux-complete-2.6.1+2.6.1.tar.gz   
-root@ippbx01:~# cd dahdi-linux-complete-2.6.1+2.6.1
-root@ippbx01:~/dahdi-linux-complete-2.6.1+2.6.1# make                
-root@ippbx01:~/dahdi-linux-complete-2.6.1+2.6.1# make install        
-root@ippbx01:~/dahdi-linux-complete-2.6.1+2.6.1# make config         
-root@ippbx01:~/dahdi-linux-complete-2.6.1+2.6.1# cd ../
+root@ippbx01:~# tar -zxf dahdi-linux-complete-current.tar.gz
+root@ippbx01:~# cd dahdi-linux-complete-2.9.1.1+2.9.1/
+root@ippbx01:~/dahdi-linux-complete-2.9.1.1+2.9.1# make all
+root@ippbx01:~/dahdi-linux-complete-2.9.1.1+2.9.1# make install
+root@ippbx01:~/dahdi-linux-complete-2.9.1.1+2.9.1# make config
+root@ippbx01:~/dahdi-linux-complete-2.9.1.1+2.9.1# cd ../
 ```
 
 Continue to install libpri
 --------------------------
 
 ```
-root@ippbx01:~# tar  -zxvf  libpri-1.4.12.tar.gz           
-root@ippbx01:~# cd libpri-1.4.12
-root@ippbx01:~/libpri-1.4.12# make                         
-root@ippbx01:~/libpri-1.4.12# make install                 
-root@ippbx01:~/libpri-1.4.12# cd ../
+root@ippbx01:~# tar -zxf libpri-1.4-current.tar.gz
+root@ippbx01:~# cd libpri-1.4.14/
+root@ippbx01:~/libpri-1.4.14# make                         
+root@ippbx01:~/libpri-1.4.14# make install                 
+root@ippbx01:~/libpri-1.4.14# cd ../
 ```
 
 Finally install Asterisk
