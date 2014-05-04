@@ -140,3 +140,9 @@ Check if asterisk allocates network ports:
 ```
 root@ippbx01:~# netstat -lnptu | grep asterisk
 ```
+
+Enter Asterisk console:
+
+```
+root@ippbx01:~# asterisk -rvvv
+```
