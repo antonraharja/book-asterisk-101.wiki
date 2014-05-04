@@ -1,4 +1,4 @@
-Welcome to the book-asterisk-101 wiki!
+Welcome to the **Asterisk 101 Companion Material** Wiki.
 
 * [[Chapter 1]]
 * [[Chapter 2]]
