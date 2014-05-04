@@ -16,6 +16,7 @@ secret=112233
 host=dynamic
 qualify=yes
 disallow=all
+allow=gsm
 allow=ulaw
 ```
 
@@ -29,7 +30,7 @@ asterisk -rx "sip reload"
 Configure user agent
 --------------------
 
-Configure your device, a softphone or IP phone, to use username 101 and password 112233.
+Configure your device, a softphone or IP phone, to use username **101** and password **112233**.
 
 Please make sure that you saw the status Registered (or Ready) in your device.
 
@@ -55,4 +56,4 @@ asterisk -rx "sip show peers"
 Dial
 ----
 
-From the registered SIP extension, please dial to 1000.
+From the registered SIP extension, please dial to **1000**.
