@@ -1,0 +1,51 @@
+Hello World
+===========
+
+This is "Hello World" for Asterisk, the first setting and testing of SIP extension calling a service.
+
+Edit /etc/asterisk/sip.conf
+---------------------------
+
+Go to the bottom of this file and add these lines:
+
+```
+[101]
+type=friend
+defaultuser=101
+secret=112233
+host=dynamic
+qualify=yes
+```
+
+Reload SIP configuration
+------------------------
+
+```
+# asterisk -rx "sip reload"
+```
+
+Configure user agent
+--------------------
+
+Configure your device, a softphone or IP phone, to use username 101 and password 112233.
+
+Please make sure that you saw the status Registered (or Ready) in your device.
+
+Check registration status in server
+-----------------------------------
+
+```
+# asterisk -r
+> sip show peers
+```
+
+or use a single line of command from Linux console:
+
+```
+# asterisk -rx "sip show peers"
+```
+
+Dial
+----
+
+From the registered SIP extension, please dial to 1000.
