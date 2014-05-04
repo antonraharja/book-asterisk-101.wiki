@@ -1,5 +1,5 @@
-Asterisk 1.8 Installation in CentOS 6.3
-=======================================
+Asterisk 1.8 Installation in CentOS
+===================================
 
 Description
 -----------
