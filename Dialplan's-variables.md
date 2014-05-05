@@ -1,7 +1,8 @@
-Dialplan's variables
-====================
+# Dialplan's variables
 
-${EXTEN}
+## Variables
+
+Variable ```${EXTEN}```:
 
 - ${EXTEN} match with dialed extensions
 - 9${EXTEN} will add number 9 to ${EXTEN}
@@ -9,8 +10,7 @@ ${EXTEN}
 - ${EXTEN:2} will remove first 2 digits of ${EXTEN}
 - ${EXTEN:1:3} will remove first digit and get 3 digits after
 
-Examples
---------
+## Examples
 
 If ${EXTEN} is 5501:
 
@@ -22,6 +22,8 @@ ${EXTEN:2}   | 01
 9${EXTEN:3}  | 91
 ${EXTEN:1:2} | 50
 
-If caller dialed 901612345678 
-then a dialplan manipulation for ${EXTEN:1} will be 01612345678 
-and for ${EXTEN:0:3} will be 016 
+More example:
+
+If caller dialed **901612345678** 
+then a dialplan manipulation for ${EXTEN:1} will results **01612345678**  
+and for ${EXTEN:0:3} will result **016**  

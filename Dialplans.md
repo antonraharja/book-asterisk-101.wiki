@@ -54,6 +54,7 @@ Add this line to the bottom of the file:
 ; exten = _55XX,1,Dial(SIP/1${EXTEN:2})
 
 [office]
+
 ; this context includes context 'services' 
 ; loaded from /etc/asterisk/extensions_main.conf
 include = services
@@ -68,6 +69,7 @@ include = internal
 include = catchall
 
 [store]
+
 include = services
 include = pstn-local
 include = pstn-long-distance
@@ -125,26 +127,30 @@ exten = 78,1,Answer
 ; in this file we configured Class of Services contexts that defines call routes
 ; these contexts may be included by contexts in /etc/asterisk/extensions_phone.conf
 
-
-
 [internal]
+
 exten = _55XX,1,NoOp(Internal calls)
     same = n,Dial(SIP/1${EXTEN:2})
     same = n,Hangup
 
 [pstn-local]
+
 exten = _9N.,1,Dial(DAHDI/g0/${EXTEN:1})
 exten = _903N.,1,Dial(DAHDI/g0/${EXTEN:3})
 
 [pstn-long-distance]
+
 exten = _90N.,1,Dial(SIP/192.168.1.12/${EXTEN:1})
 
 [mobile]
+
 exten = _901.,1,Dial(SIP/192.168.1.12/${EXTEN:1})
 
 [international]
+
 exten = _900Z.,1,Dial(SIP/192.168.1.12/+${EXTEN:3})
 
 [catchall]
+
 exten = _X.,1,Playback(silence/1&an-error-has-occured)
 ```

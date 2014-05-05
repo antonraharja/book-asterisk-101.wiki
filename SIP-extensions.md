@@ -45,27 +45,24 @@ qualify=yes
 nat=yes
 canreinvite=no
 disallow=all
-allow=gsm
 allow=ulaw
-callerid="Phone 1" <5101>
+callerid="Office Phone 1" <5501>
 deny=0.0.0.0/0.0.0.0
-permit=192.168.0.0/255.255.255.0
+permit=192.168.0.0/255.255.0.0
 
 
 [102]
 type=friend
 host=dynamic
-context=office
+context=store
 defaultuser=102
 secret=112233
 qualify=yes
 nat=yes
 canreinvite=no
 disallow=all
-allow=gsm
 allow=ulaw
-callerid="Phone 2" <5102>
+callerid="Store Phone 2" <5502>
 deny=0.0.0.0/0.0.0.0
-permit=192.168.0.0/255.255.255.0
+permit=192.168.0.0/255.255.0.0
 ```
-

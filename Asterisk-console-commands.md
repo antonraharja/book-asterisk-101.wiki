@@ -1,5 +1,4 @@
-Asterisk console commands 
-=========================
+# Asterisk console commands 
 
 Entering asterisk console:
 
