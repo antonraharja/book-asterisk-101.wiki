@@ -11,9 +11,11 @@ pwd      | show the present working Directory
 cd       | change Directory
 mkdir    | make directory 
 touch    | create an empty file
-rm       | remove file or empty directory
 rmdir    | remove empty directory
+rm       | remove file or empty directory
+rm -rf   | remove non-empty directory
 cp       | copy files 
+cp -rR   | copy directory and its content
 mv       | move files 
 cat      | display the content of file to output
 chmod    | change file permissions
