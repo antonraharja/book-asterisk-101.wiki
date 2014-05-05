@@ -32,7 +32,7 @@ Please make sure that you have installed these packages correctly
 ```
 apt-get install build-essential zlib1g-dev libxml2-dev libncurses-dev
 apt-get install libnewt-dev linux-headers-$(uname -r) libmysqlclient-dev
-apt-get install libssl-dev subversion wget
+apt-get install libsqlite3-dev libssl-dev subversion wget
 ```
 
 Make sure all the packages are in this directory (```/home/anton```).
