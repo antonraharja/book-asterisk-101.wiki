@@ -1,9 +1,7 @@
-SIP extensions and dialplans
-============================
+# SIP extensions and dialplans
 
 
-Introduction
-------------
+## Introduction
 
 After successful installation, further more after successful the first SIP setting and testing on [[Chapter 1]],
 we want to learn more about how to actually add extensions, in this case SIP extensions, and make them call
@@ -17,8 +15,7 @@ Instead of working directly with above files, we will instead use other files wh
 * SIP extensions will be added in ```/etc/asterisk/sip_friends.conf```.
 * Dialplans will be added in ```/etc/asterisk/extensions_main.conf```.
 
-Edit /etc/asterisk/sip.conf
----------------------------
+## Edit /etc/asterisk/sip.conf
 
 From this file we will include ```sip_friends.conf```.
 
@@ -28,8 +25,7 @@ Add this line to the bottom of the file:
 #include sip_friends.conf
 ```
 
-Edit ```/etc/asterisk/sip_friends.conf```
------------------------------------------
+## Edit /etc/asterisk/sip_friends.conf
 
 ```
 ; vi /etc/asterisk/sip_friends.conf
@@ -71,8 +67,7 @@ deny=0.0.0.0/0.0.0.0
 permit=192.168.0.0/255.255.255.0
 ```
 
-Edit /etc/asterisk/extensions.conf
-----------------------------------
+## Edit /etc/asterisk/extensions.conf
 
 From this file we will include ```extensions_main.conf```.
 
@@ -82,8 +77,7 @@ Add this line to the bottom of the file:
 #include extensions_main.conf
 ```
 
-Edit ```/etc/asterisk/extensions_main.conf```
----------------------------------------------
+## Edit /etc/asterisk/extensions_main.conf
 
 ```
 ; vi /etc/asterisk/extensions_main.conf
