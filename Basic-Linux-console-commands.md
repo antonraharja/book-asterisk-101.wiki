@@ -72,7 +72,8 @@ vi or vim commands
 Commands       | Descriptions
 -------------- | ------------
 ```<INSERT>``` | start editing by pressing INSERT button
+i              | just like ```<INSERT>```
 :w             | write to file or save
-:w!            | save and exit
+:wq            | save and quit
 :q!            | quit and discard
 dd             | delete entire line
