@@ -17,10 +17,22 @@ cp       | copy files
 mv       | move files 
 cat      | display the content of file to output
 
-Text editors
+Filters and tools
+-----------------
 
-Editors    | Descriptions
----------- | ------------
-vi/vim     | Linux native text editor
-nano       | Ubuntu text editor
-mc/mcedit  | Midnight Commander text editor
+Tools     | Descriptions
+--------- | ------------
+more      | filter the output at one page at a time
+less      | a better ```more```
+grep      | filter the output based on search criteria
+cut       | cut the output based on delimeters
+awk / sed | advance string manipulation
+
+Text editors
+------------
+
+Editors      | Descriptions
+------------ | ------------
+vi / vim     | Linux native text editor
+nano         | Ubuntu text editor
+mc / mcedit  | Midnight Commander text editor
