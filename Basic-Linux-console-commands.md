@@ -36,6 +36,14 @@ awk / sed | advance string manipulation
 clear     | clear the console
 history   | get the list of commands you have typed before
 
+Example of using cut and sed:
+
+Get IP address of extension 20001
+
+```
+asterisk -rx 'sip show peers' | grep 20001 | sed 's/  */\ /g' | cut -d' ' -f2
+```
+
 User management tools
 ---------------------
 
