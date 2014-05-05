@@ -136,6 +136,21 @@ ASTVARRUNDIR=/var/run/asterisk
 ASTETCDIR=/etc/asterisk
 ```
 
+Start DAHDI and Asterisk manually
+---------------------------------
+
+Start DAHDI manually:
+
+```
+/etc/init.d/dahdi start
+```
+
+Start Asterisk manually:
+
+```
+/etc/init.d/rc.debian.asterisk start
+```
+
 Reboot and check if asterisk is running
 ---------------------------------------
 
