@@ -26,6 +26,8 @@ Tools     | Descriptions
 --------- | ------------
 more      | filter the output at one page at a time
 less      | a better ```more```
+tail      | open a file and follow its updates
+tee       | receive input from file and save it on another
 grep      | filter the output based on search criteria
 cut       | cut the output based on delimeters
 awk / sed | advance string manipulation
