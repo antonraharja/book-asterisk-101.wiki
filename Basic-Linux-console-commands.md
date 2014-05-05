@@ -16,6 +16,8 @@ touch    | create an empty file
 cp       | copy files 
 mv       | move files 
 cat      | display the content of file to output
+chmod    | change file permissions
+chown    | change file ownerships
 
 Filters and tools
 -----------------
@@ -27,6 +29,19 @@ less      | a better ```more```
 grep      | filter the output based on search criteria
 cut       | cut the output based on delimeters
 awk / sed | advance string manipulation
+
+User management tools
+---------------------
+
+Tools               | Descriptions
+------------------- | ------------
+passwd              | change password
+useradd / adduser   | add new user
+userdel             | delete user
+usermod             | modify user
+groupadd            | add group
+groupdel            | delete group
+groupmod            | modify group
 
 Text editors
 ------------
