@@ -15,7 +15,7 @@ Instead of working directly with above files, we will instead use other files wh
 * SIP extensions will be added in ```/etc/asterisk/sip_friends.conf```.
 * Dialplans will be added in ```/etc/asterisk/extensions_main.conf```.
 
-More about the dialplans can be found on the [[next topic|Dialplans]].
+More about the dialplans can be found on the [[next topic|Structured dialplans]].
 
 ## Edit /etc/asterisk/sip.conf
 

@@ -8,7 +8,7 @@ Topics in Chapter 2
 
 * [[Asterisk console commands]]
 * [[SIP extensions]]
-* [[Dialplans]]
+* [[Structured dialplans]]
 * [[Dialplan's patterns]]
 * [[Dialplan's variables]]
 * [[Class of Service]]
