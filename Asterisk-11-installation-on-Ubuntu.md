@@ -139,7 +139,19 @@ ASTETCDIR=/etc/asterisk
 Reboot and check if asterisk is running
 ---------------------------------------
 
-Check if the process is exists:
+Use one of these commands to reboot the server:
+
+```
+shutdown -h now
+```
+
+or
+
+```
+reboot
+```
+
+After the server up check if the Asterisk process is exists (is running):
 
 ```
 ps ax | grep asterisk
