@@ -53,3 +53,14 @@ Editors      | Descriptions
 vi / vim     | Linux native text editor
 nano         | Ubuntu text editor
 mc / mcedit  | Midnight Commander text editor
+
+vi or vim commands
+------------------
+
+Commands | Descriptions
+-------- | ------------
+<INSERT> | start editing by pressing INSERT button
+:w       | write to file or save
+:w!      | save and exit
+:q!      | quit and discard
+dd       | delete entire line
