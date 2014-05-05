@@ -1,9 +1,9 @@
-# SIP extensions and dialplans
+# SIP extensions
 
 
 ## Introduction
 
-After successful installation, further more after successful the first SIP setting and testing on [[Chapter 1]],
+After successful installation, further more after successful the first SIP setting and testing on [[Hello World]],
 we want to learn more about how to actually add extensions, in this case SIP extensions, and make them call
 each other, provide call services and create some sort of Class of Services.
 
@@ -14,6 +14,8 @@ Instead of working directly with above files, we will instead use other files wh
 
 * SIP extensions will be added in ```/etc/asterisk/sip_friends.conf```.
 * Dialplans will be added in ```/etc/asterisk/extensions_main.conf```.
+
+More about the dialplans can be found on the [[next topic|Dialplans]].
 
 ## Edit /etc/asterisk/sip.conf
 
@@ -67,26 +69,3 @@ deny=0.0.0.0/0.0.0.0
 permit=192.168.0.0/255.255.255.0
 ```
 
-## Edit /etc/asterisk/extensions.conf
-
-From this file we will include ```extensions_main.conf```.
-
-Add this line to the bottom of the file:
-
-```
-#include extensions_main.conf
-```
-
-## Edit /etc/asterisk/extensions_main.conf
-
-```
-; vi /etc/asterisk/extensions_main.conf
-; this file included by /etc/asterisk/extensions.conf
-
-#include extensions_phones.conf
-#include extensions_services.conf
-#include extensions_cos.conf
-
-; Please make sure that above files are exists in /etc/asterisk
-; If they don't exists then you need to create them
-```
