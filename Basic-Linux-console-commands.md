@@ -69,10 +69,10 @@ mc / mcedit  | Midnight Commander text editor
 vi or vim commands
 ------------------
 
-Commands | Descriptions
--------- | ------------
-<INSERT> | start editing by pressing INSERT button
-:w       | write to file or save
-:w!      | save and exit
-:q!      | quit and discard
-dd       | delete entire line
+Commands       | Descriptions
+-------------- | ------------
+```<INSERT>``` | start editing by pressing INSERT button
+:w             | write to file or save
+:w!            | save and exit
+:q!            | quit and discard
+dd             | delete entire line
