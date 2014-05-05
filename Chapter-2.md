@@ -6,9 +6,9 @@ This chapter focus on understanding extensions and dialplans in Asterisk.
 Topics in Chapter 2
 -------------------
 
-* [[Asterisk console commands]]
-* [[SIP to SIP calls]]
-* [[Dialplan's patterns]]
-* [[Dialplan's variables]]
-* [[SIP extensions]]
-* [[Structured dialplans]]
+* [[2.1 Asterisk console commands]]
+* [[2.2 SIP to SIP calls]]
+* [[2.3 Dialplan's patterns]]
+* [[2.4 Dialplan's variables]]
+* [[2.5 SIP extensions]]
+* [[2.6 Structured dialplans]]
