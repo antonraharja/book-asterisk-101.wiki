@@ -9,10 +9,10 @@ Commands | Functions
 ls       | list file or directory
 pwd      | show the present working Directory
 cd       | change Directory
-rm       | remove file or empty directory
-rmdir    | remove empty directory
 mkdir    | make directory 
 touch    | create an empty file
+rm       | remove file or empty directory
+rmdir    | remove empty directory
 cp       | copy files 
 mv       | move files 
 cat      | display the content of file to output
