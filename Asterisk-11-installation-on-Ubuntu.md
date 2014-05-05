@@ -87,7 +87,7 @@ Please note that if you upgrade or re-compile always do these 4 steps on every u
 ./configure
 make menuconfig
 make
-install
+make install
 ```
 
 Do below command once only on first installation. If you upgrade or re-compile then do not repeat this step:
