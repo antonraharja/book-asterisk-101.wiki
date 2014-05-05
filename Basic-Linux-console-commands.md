@@ -7,7 +7,7 @@ File and directory operations
 Commands | Functions
 -------- | ---------
 ls       | list file or directory
-pwd      | show the current working Directory
+pwd      | show the present working Directory
 cd       | change Directory
 rm       | remove file or empty directory
 rmdir    | remove empty directory
@@ -31,6 +31,8 @@ tee       | receive input from file and save it on another
 grep      | filter the output based on search criteria
 cut       | cut the output based on delimeters
 awk / sed | advance string manipulation
+clear     | clear the console
+history   | get the list of commands you have typed before
 
 User management tools
 ---------------------
