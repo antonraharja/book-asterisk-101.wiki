@@ -163,8 +163,14 @@ Check if asterisk allocates network ports:
 netstat -lnptu | grep asterisk
 ```
 
-Enter Asterisk console:
+Enter Asterisk console (press ```Ctrl+C``` or command ```quit``` to exit):
 
 ```
 asterisk -rvvv
+```
+
+Check DAHDI:
+
+```
+dahdi_cfg -vvv
 ```
