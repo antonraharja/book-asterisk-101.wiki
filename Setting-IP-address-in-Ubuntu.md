@@ -46,12 +46,6 @@ Restart network
 ---------------
 
 ```
-/etc/init.d/networking restart
-```
-
-or
-
-```
 service networking restart
 ```
 
