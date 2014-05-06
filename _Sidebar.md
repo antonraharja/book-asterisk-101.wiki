@@ -1,4 +1,6 @@
-Chapters
+[[Home]]
+
+List of chapters
 
 * [[Chapter 1|1.-Chapter-1]]
 * [[Chapter 2|2.-Chapter-2]]
