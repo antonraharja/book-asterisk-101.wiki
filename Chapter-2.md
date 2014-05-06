@@ -10,7 +10,7 @@ Topics in Chapter 2
 * [[2.2 Asterisk Console Commands]]
 * [[2.3 Asterisk Log Files]]
 * [[2.4 Remote Access]]
-* [[2.5 Dialplan Patterns]]
+* [[2.5 Writing Dialplan]]
 * [[2.6 Dialplan Variables]]
 * [[2.7 SIP Extensions]]
 * [[2.8 Structured Dialplans]]
