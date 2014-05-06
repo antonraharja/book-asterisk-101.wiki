@@ -1,1 +1,1 @@
-Contact maintainer: antonrd@gmail.com
+Author: [Anton Raharja](http://www.antonraharja.com)
