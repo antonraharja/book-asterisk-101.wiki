@@ -17,7 +17,7 @@ Table of Contents
 	* [[2.4 Remote Access]]
 	* [[2.5 Writing Dialplan]]
 	* [[2.6 Simplify Dialplan]]
-	* [[2.7 SIP Extensions]]
+	* [[2.7 SIP Accounts]]
 	* [[2.8 Structured Dialplans]]
 
 * [[Chapter 3|3.-Chapter-3]]
