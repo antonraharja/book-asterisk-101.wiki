@@ -1,48 +1,46 @@
 Welcome to the **Asterisk 101 Companion Material** Wiki.
 
-Update **150804**
-
 Table of Contents
 
-* [Chapter 1](Chapter-01.md)
-	* [Basic Linux Console Commands](Chapter_01/Basic-Linux-Console-Commands.md)
-	* [Setting IP Address in CentOS](Chapter_01/Setting-IP-Address-in-CentOS.md)
-	* [Setting IP Address in Ubuntu](Chapter_01/Setting-IP-Address-in-Ubuntu.md)
-	* [Asterisk 1.8 Installation on CentOS](Chapter_01/Asterisk-1.8-Installation-on-CentOS.md)
-	* [Asterisk 11 Installation on Ubuntu](Chapter_01/Asterisk-11-Installation-on-Ubuntu.md)
-	* [Hello-Friend](Chapter_01/Hello-Friend.md)
+* [[Chapter 1|1.-Chapter-1]]
+	* [[1.1 Basic Linux console commands]]
+	* [[1.2 Setting IP address in CentOS]]
+	* [[1.3 Setting IP address in Ubuntu]]
+	* [[1.4 Asterisk 1.8 installation on CentOS]]
+	* [[1.5 Asterisk 11 installation on Ubuntu]]
+	* [[1.6 Hello World]]
 
-* [Chapter 2](Chapter-02.md)
-	* [SIP to SIP Calls](Chapter_02/SIP-to-SIP-Calls.md)
-	* [Asterisk Console Commands](Chapter_02/Asterisk-Console-Commands.md)
-	* [Asterisk Log Files](Chapter_02/Asterisk-Log-Files.md)
-	* [Remote Access](Chapter_02/Remote-Access.md)
-	* [Writing Dialplan](Chapter_02/Writing-Dialplan.md)
-	* [Simplify Dialplan](Chapter_02/Simplify-Dialplan.md)
-	* [SIP Accounts](Chapter_02/SIP-Accounts.md)
-	* [Structured Dialplans](Chapter_02/Structured-Dialplans.md)
+* [[Chapter 2|2.-Chapter-2]]
+	* [[2.1 SIP to SIP Calls]]
+	* [[2.2 Asterisk Console Commands]]
+	* [[2.3 Asterisk Log Files]]
+	* [[2.4 Remote Access]]
+	* [[2.5 Writing Dialplan]]
+	* [[2.6 Simplify Dialplan]]
+	* [[2.7 SIP Accounts]]
+	* [[2.8 Structured Dialplans]]
 
-* [Chapter 3](Chapter-03.md)
-	* [SIP Debug](Chapter_03/SIP-Debug.md)
-	* [Mini sip.conf](Chapter_03/Mini-sip.conf.md)
-	* [Mini extensions.conf](Chapter_03/Mini-extensions.conf.md)
-	* [Trunking](Chapter_03/Trunking.md)
-	* [Asterisk Startup](Chapter_03/Asterisk-Startup.md)
+* [[Chapter 3|3.-Chapter-3]]
+	* [[3.1 SIP Debug]]
+	* [[3.2 Mini sip.conf]]
+	* [[3.3 Mini extensions.conf]]
+	* [[3.4 Trunking]]
+	* [[3.5 Asterisk Startup]]
 
-* [Chapter 4](Chapter-04.md)
-	* [Call Detail Record](Chapter_04/Call-Detail-Record.md)
-	* [Asterisk CDR Viewer](Chapter_04/Asterisk-CDR-Viewer.md)
-	* [System Recorder](Chapter_04/System-Recorder.md)
-	* [Music On Hold](Chapter_04/Music-On-Hold.md)
-	* [Conference Room](Chapter_04/Conference-Room.md)
-	* [Ring Groups](Chapter_04/Ring-Groups.md)
-	* [Automatic Call Distribution](Chapter_04/Automatic-Call-Distribution.md)
-	* [Interactive Voice Response](Chapter_04/Interactive-Voice-Response.md)
+* [[Chapter 4|4.-Chapter-4]]
+	* [[4.1 Call Detail Record]]
+	* [[4.2 Asterisk CDR Viewer]]
+	* [[4.3 System Recorder]]
+	* [[4.4 Music On Hold]]
+	* [[4.5 Conference Room]]
+	* [[4.6 Ring Groups]]
+	* [[4.7 Automatic Call Distribution]]
+	* [[4.8 Interactive Voice Response]]
 
-* [Chapter 5](Chapter-05.md)
-	* [DAHDI](Chapter_05/DAHDI.md)
-	* [Voicemail](Chapter_05/Voicemail.md)
-	* [G729](Chapter_05/G729.md)
-	* [SIP Video Calls](Chapter_05/SIP-Video-Calls.md)
-	* [Fail2Ban](Chapter_05/Fail2Ban.md)
-	* [FreePBX on Ubuntu](Chapter_05/FreePBX-on-Ubuntu.md)
+* [[Chapter 5|5.-Chapter-5]]
+	* [[5.1 DAHDI]]
+	* [[5.2 Voicemail]]
+	* [[5.3 G729]]
+	* [[5.4 SIP Video Calls]]
+	* [[5.5 Fail2Ban]]
+	* [[5.6 FreePBX on Ubuntu]]
